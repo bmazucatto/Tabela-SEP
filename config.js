@@ -11,5 +11,5 @@ window.VERDAO_CONFIG = {
     messagingSenderId: "343498996313",
     appId: "1:343498996313:web:2648d2a47a10f2f2d90f48"
   },
-  emails: { pai: "bmazucatto@gmail.com", filho: "" }
+  emails: { pai: "bmazucatto@gmail.com", filho: "vincebm17@gmail.com" }
 };
